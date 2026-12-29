@@ -1,0 +1,6 @@
+// Nomes dos botoes e textos proprios de cada console; o motor escreve com os da PSP
+const T = { '3ds': [['APERTE X PARA', 'APERTE A PARA'], ['PRESS X TO', 'PRESS A TO'], ['Quadrado', 'Y'], ['Triângulo', 'X'], ['Círculo', 'A'], ['(Square)', '(Y)'], ['(Triangle)', '(X)'], ['(Circle)', '(A)'], ['hold Circle', 'hold A'], ['Hold Circle', 'Hold A']] };
+const A = { '3ds': [['X: pular', 'B: pular'], ['X: jump', 'B: jump'], ['Mover: direcional ou analógico', 'Mover: botão deslizante ou direcional'], ['Move: d-pad or analog stick', 'Move: circle pad or d-pad'], ['Círculo', 'A'], ['Circle', 'A'], ['Quadrado', 'Y'], ['Square', 'Y'], ['Triângulo', 'X'], ['Triangle', 'X'], ['SELECT: granada (cima', 'SELECT ou ZL: granada (cima'], ['SELECT: grenade (up', 'SELECT or ZL: grenade (up'], ['Shank - versão 5 para PSP', 'Shank - versão 1 para Nintendo 3DS'], ['Shank - PSP version 5', 'Shank - Nintendo 3DS version 1'], ['Adaptação para a PSP:', 'Adaptação para o 3DS:'], ['PSP adaptation:', '3DS adaptation:']] };
+const troca = (s, L) => { for (const [a, b] of L) s = s.split(a).join(b); return s; };
+exports.botoes = (s, c) => troca(s, T[c]);
+exports.ajuda = (o, c) => { for (const l in o) for (const p of o[l]) for (const q of p) q[1] = troca(q[1], A[c]); };

@@ -1,0 +1,72 @@
+# Receita do CIA. As permissoes sao so as que o jogo usa.
+BasicInfo:
+  Title: Shank
+  ProductCode: CTR-P-SHNK
+  Logo: Homebrew
+RomFs:
+  RootPath: $(ROMFS)
+TitleInfo:
+  Category: Application
+  UniqueId: 0xF5A4B
+Option:
+  UseOnSD: true
+  FreeProductCode: true
+  MediaFootPadding: false
+  EnableCrypt: false
+  EnableCompress: true
+AccessControlInfo:
+  CoreVersion: 2
+  DescVersion: 2
+  ReleaseKernelMajor: "02"
+  ReleaseKernelMinor: "33"
+  UseExtSaveData: false
+  FileSystemAccess:
+   - DirectSdmc
+  MemoryType: Application
+  SystemMode: 64MB
+  IdealProcessor: 0
+  AffinityMask: 1
+  Priority: 16
+  MaxCpu: 0
+  HandleTableSize: 0x200
+  DisableDebug: false
+  EnableForceDebug: false
+  CanWriteSharedPage: true
+  CanUsePrivilegedPriority: false
+  CanUseNonAlphabetAndNumber: true
+  PermitMainFunctionArgument: true
+  CanShareDeviceMemory: true
+  RunnableOnSleep: false
+  SpecialMemoryArrange: true
+  SystemModeExt: 124MB
+  CpuSpeed: 804mhz
+  EnableL2Cache: true
+  CanAccessCore2: true
+  IORegisterMapping:
+   - 1ff00000-1ff7ffff
+  MemoryMapping:
+   - 1f000000-1f5fffff:r
+  SystemCallAccess:
+@@SVC@@
+  ServiceAccessControl:
+   - APT:U
+   - ac:u
+   - cfg:u
+   - dsp::DSP
+   - fs:USER
+   - gsp::Gpu
+   - gsp::Lcd
+   - hid:USER
+   - ir:rst
+   - ndm:u
+   - ns:s
+   - ptm:u
+   - ptm:sysm
+   - APT:A
+   - APT:S
+SystemControlInfo:
+  SaveDataSize: 0KB
+  RemasterVersion: 0
+  StackSize: 0xC0000
+  Dependency:
+@@DEP@@

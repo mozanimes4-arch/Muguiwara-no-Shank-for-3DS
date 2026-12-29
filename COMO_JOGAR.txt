@@ -1,0 +1,33 @@
+SHANK NO NINTENDO 3DS - CAMPANHA COMPLETA, versao 1.1, 400 colunas (CIA) (precisa de New 3DS, New 3DS XL ou New 2DS XL desbloqueado)
+Adaptacao: Nameless99_Afro, Malolo
+
+INSTALAR (versao CIA: fica no menu do console, com icone proprio)
+1. Copie a pasta "cias" para a raiz do cartao SD e aceite juntar. Durante a instalacao sao precisos cerca de 850 MB livres.
+2. Abra o FBI > SD > cias > Shank.cia > Install CIA (ou "Install and delete CIA", que apaga o .cia no fim).
+3. Volte ao menu HOME e abra o Shank. Na primeira vez ele aparece como um presente por abrir.
+4. Som: o console precisa do ficheiro sdmc:/3ds/dspfirm.cdc. Se outros jogos caseiros ja tem som, ele ja existe. Se o Shank
+   abrir mudo, rode o DSP1 (ou Rosalina: L + baixo + SELECT > Miscellaneous options > Dump DSP firmware) e abra-o de novo.
+JA TINHA A VERSAO EM PASTA? O progresso continua. Depois de confirmar que o CIA abre, pode apagar do cartao
+3ds/Shank/dados e 3ds/Shank/Shank.3dsx. NAO apague os ficheiros progresso_ dessa pasta: sao as suas gravacoes.
+
+COMANDOS (aparecem tambem na tela de baixo)
+Botao deslizante ou direcional: mover   B: pular (duas vezes: segundo pulo)
+Y: faca, beber e apanhar                X: motosserra ou machete
+R: arma de fogo (cima ou baixo mira)    L: agarrar (cima + L: bote por cima)
+A + direcao: esquivar                   A parado: defender
+ZL, ZR ou SELECT: granada               SELECT + X: trocar arma pesada
+START: pausa                            SELECT + Y: trocar arma de fogo
+Nos menus: A confirma, B volta. Filmes: qualquer botao salta.
+
+MENU DE TESTES (escolher fase, ponto, armas e vida infinita; nada e gravado)
+No menu inicial (Jogar a historia...) ou na pausa, aperte no direcional:
+CIMA CIMA BAIXO BAIXO ESQUERDA DIREITA ESQUERDA DIREITA
+
+IDIOMA
+Menu inicial ou pausa > Definicoes > Idioma: Portugues / English
+
+SE ALGO CORRER MAL
+Mande 3ds/Shank/registro.txt e diga a fase e o lugar.
+O progresso fica em 3ds/Shank/progresso_shankSalvo.txt: nao o apague.
+
+Esta versao foi feita da sua copia do jogo. E so para si: nao a partilhe.

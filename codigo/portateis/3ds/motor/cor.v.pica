@@ -1,0 +1,22 @@
+; Vertices ja no plano da tela: posicao, cor e ponto da textura
+.fvec projection[4]
+.constf k(0.00392156863, 0.0, 1.0, 0.5)
+.out outpos position
+.out outclr color
+.out outtc0 texcoord0
+.alias intex v0
+.alias inclr v1
+.alias inpos v2
+.proc main
+	mov r0.xy, inpos.xy
+	mov r0.z, k.yyyy
+	mov r0.w, k.zzzz
+	dp4 outpos.x, projection[0], r0
+	dp4 outpos.y, projection[1], r0
+	dp4 outpos.z, projection[2], r0
+	dp4 outpos.w, projection[3], r0
+	mov r1, inclr
+	mul outclr, k.xxxx, r1
+	mov outtc0, intex
+	end
+.end
