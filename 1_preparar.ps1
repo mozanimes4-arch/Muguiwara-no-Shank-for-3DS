@@ -20,7 +20,7 @@ if (-not $lib -and (Pergunta 'Faltam as bibliotecas numpy e pillow. Instalar com
 # compilador do 3DS: devkitPro
 function Acha-Dkp { foreach ($p in @($DevkitPro, $env:SHANK_DEVKITPRO, $env:DEVKITPRO) + ('CDEFG'.ToCharArray() | ForEach-Object { "${_}:\devkitPro" })) { if ($p -and (Test-Path "$p\msys2\usr\bin\pacman.exe")) { return $p } } }
 $d = Acha-Dkp
-if (-not $d -and (Pergunta 'Falta o devkitPro (compilador do 3DS, cerca de 1 GB). Baixar o instalador oficial e abri-lo?')) {
+if (-not $d -and (Pergunta 'Falta o devkitPro (compilador do 3DS, ocupa cerca de 2 GB). Baixar o instalador oficial e abri-lo?')) {
   $f = Baixa 'https://github.com/devkitPro/installer/releases/download/v3.0.3/devkitProUpdater-3.0.3.exe' '038a99dc84f1ca0b52e9e0e074a94a3b0672e6d7bf0988563f0ab0812dcbb38d'
   Write-Host 'No instalador, deixe a pasta C:\devkitPro e marque "3DS Development". Espero ate ele fechar.'; Start-Process $f -Wait; $d = Acha-Dkp
 }

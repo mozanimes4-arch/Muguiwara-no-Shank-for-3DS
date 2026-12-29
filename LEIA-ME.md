@@ -11,7 +11,9 @@ Adaptação: **Nameless99_Afro, Malolo**.
 
 - **Shank** da Steam, instalado no PC
 - **New 3DS, New 3DS XL ou New 2DS XL** desbloqueado, com o FBI e 850 MB livres no cartão SD (o 3DS antigo não foi testado)
-- Windows 10 ou 11, com 5 GB livres (mais 1 GB se ainda não tiver o devkitPro)
+- Windows 10 ou 11, com 5 GB livres (mais 2 GB se ainda não tiver o devkitPro)
+
+Versões exatas de cada ferramenta e kit de desenvolvimento, espaço e memória: **[REQUISITOS.md](REQUISITOS.md)**.
 
 ## Montar (Windows)
 

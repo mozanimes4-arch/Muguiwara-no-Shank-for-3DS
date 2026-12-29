@@ -17,7 +17,9 @@ Adaptation by **Nameless99_Afro, Malolo**.
 
 - **Shank** for PC, installed from Steam (your own copy)
 - A homebrew-enabled **New 3DS, New 3DS XL or New 2DS XL** with FBI and 850 MB free on the SD card (the original 3DS is untested)
-- Windows 10 or 11 with 5 GB free, plus 1 GB if devkitPro is not installed yet
+- Windows 10 or 11 with 5 GB free, plus 2 GB if devkitPro is not installed yet
+
+Exact versions of every tool and development kit, disk space and memory: **[REQUIREMENTS.md](REQUIREMENTS.md)**.
 
 ## Build it (Windows)
 
