@@ -71,6 +71,17 @@ your Steam copy --> extract --> convert for the New 3DS --> translate the logic 
 | `codigo/portateis/3ds/motor` | New 3DS-specific code |
 
 ## Tested
+<p align="center">
+  <img src="01_titulo.jpg" width="32%">
+  <img src="02_1a.jpg" width="32%">
+   <img src="04_1c_frigorifico.jpg" width="32%">
+</p>
+
+<p align="center">
+  <img src="05_2a_bordel.jpg" width="32%">
+  <img src="08_4a_adega.jpg" width="32%">
+   <img src="06_2b_telhado.jpg" width="32%">
+</p>
 
 - Played on a real New 3DS: 60 frames per second in the first level, measured by the game's own log.
 - 111 checkpoints across the campaign give the same result in the PSP and 3DS versions.
